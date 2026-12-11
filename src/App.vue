@@ -7,7 +7,9 @@ import TemplateManager from "./components/TemplateManager.vue";
 import PreviewPanel from "./components/PreviewPanel.vue";
 
 // Set this to your repository URL to show a GitHub link in the header and footer.
-const REPO_URL = "";
+const REPO_URL = "https://github.com/antekonjevic/browser-qr-code-generator";
+// Sister project, linked from the footer.
+const TOOLBOX_URL = "https://toolbox.konjevicante.com";
 const logoUrl = import.meta.env.BASE_URL + "favicon.svg";
 </script>
 
@@ -82,6 +84,10 @@ const logoUrl = import.meta.env.BASE_URL + "favicon.svg";
         <a href="https://github.com/kozakdenys/qr-code-styling" target="_blank" rel="noopener">qr-code-styling</a>,
         <a href="https://github.com/parallax/jsPDF" target="_blank" rel="noopener">jsPDF</a> and
         <a href="https://vuejs.org" target="_blank" rel="noopener">Vue</a> (all MIT).
+      </p>
+      <p>
+        More free tools that run in your browser:
+        <a :href="TOOLBOX_URL" target="_blank" rel="noopener">Toolbox</a>.
       </p>
       <p class="small">“QR Code” is a registered trademark of DENSO WAVE INCORPORATED.</p>
     </div>

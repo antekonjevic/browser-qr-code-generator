@@ -8,7 +8,7 @@ A free, open-source QR code generator that runs entirely in your browser.
 - **Static codes.** The content is encoded directly in the image, so codes never expire. They also can't be edited or tracked after download.
 - **No pricing, no limits.** MIT licensed.
 
-<!-- After deploying, replace this line with: **Live:** https://<user>.github.io/<repo>/ -->
+**Live:** https://antekonjevic.github.io/browser-qr-code-generator/
 
 ## Features
 
